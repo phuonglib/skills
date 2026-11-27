@@ -44,10 +44,10 @@ business-analytics/
 ## Cài đặt
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File D:\SKILLS\business-analytics\install.ps1
+powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-Lệnh này chép `SKILL.md` và `references/` (không chép `demo/`) vào các thư mục sau:
+Chạy trong thư mục `business-analytics`. Lệnh này chép `SKILL.md` và `references/` (không chép `demo/`) vào các thư mục sau:
 
 | Công cụ | Cấp người dùng | Cấp dự án (`-Project <thư mục>`) |
 |---|---|---|

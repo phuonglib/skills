@@ -13,7 +13,7 @@ Demo cho thấy skill đi trọn một vòng SOAR trên dữ liệu **mô phỏn
 Cần Python 3.9+ với pandas và numpy, cùng thư mục dữ liệu `hoc-lieu/du-an-sau-pho/du-lieu`.
 
 ```powershell
-python D:\SKILLS\business-analytics\demo\tao-dashboard.py D:\SKILLS\hoc-lieu\du-an-sau-pho\du-lieu
+python .\demo\tao-dashboard.py <đường-dẫn>\hoc-lieu\du-an-sau-pho\du-lieu
 ```
 
 Kết quả kỳ vọng: năm dòng `OK` rồi dòng `Đã ghi …dashboard-ch03.html`.
